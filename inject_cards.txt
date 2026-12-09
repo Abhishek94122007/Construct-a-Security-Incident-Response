@@ -1,0 +1,35 @@
+T+00: WAF alert: suspicious input on /api/checkout/confirm; database syntax errors rise.
+Prompt: Declare incident, open bridge, appoint IC, preserve initial logs, set provisional severity.
+
+T+05: Two customers report unexpected order-history results; checkout remains online.
+Prompt: Correlate request IDs, freeze routine deployments, brief Legal/Privacy.
+
+T+10: Repeated anomalous requests and unusual SELECT patterns are confirmed in the scenario.
+Prompt: Set working SQLi hypothesis; scope endpoint, time window, app build, DB account and data classes.
+
+T+15: A narrow WAF rule is available; a broad rule may disrupt checkout.
+Prompt: Choose proportionate containment; document approval, monitoring and rollback.
+
+T+20: Database audit logs show unusual reads from order/customer tables; export status is unknown.
+Prompt: Consider SEV-1 escalation; preserve logs; restrict DB privileges/egress; consult Legal/Privacy.
+
+T+25: PSP reports no known PSP-side compromise; tokenisation architecture needs validation.
+Prompt: Verify data flow with PSP; do not assume card data is safe.
+
+T+30: A second route uses the same unsafe query helper.
+Prompt: Expand scope; assess checkout degradation; identify dependent services.
+
+T+35: A service credential shows activity outside its normal pattern.
+Prompt: Preserve identity evidence; plan controlled revocation/rotation and session invalidation.
+
+T+40: A code fix is prepared but tests are incomplete.
+Prompt: Require peer review, regression/security tests and rollback before deployment.
+
+T+45: Support asks whether to notify all customers; social media questions appear.
+Prompt: Prepare approved holding statement; Legal assesses notification duties.
+
+T+50: Clean build passes initial staging tests; monitoring and rollback are ready.
+Prompt: Set recovery gates, canary plan, metrics and sign-offs.
+
+T+55: Containment appears effective; investigation remains open.
+Prompt: Issue situation report with facts, unknowns, owners, decisions and next update.

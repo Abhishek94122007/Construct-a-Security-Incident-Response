@@ -1,0 +1,15 @@
+INCIDENT COMMANDER – ACTION CARD
+
+MISSION: Lead the response, maintain a shared operational picture, make time-critical decisions, and coordinate business/technical/legal owners.
+
+FIRST 5 MINUTES: Declare incident status; open bridge; name scribe; set severity; confirm affected service and decision authority; establish update cadence.
+
+DECISIONS: Narrow WAF block vs checkout degradation; escalation to SEV-1; credential/session revocation timing; recovery gate; executive escalation.
+
+ASK: What is confirmed? What is unknown? What is the customer/business impact? What evidence must be preserved? What is the safest reversible action?
+
+DO: Assign one owner and deadline to every action; log rationale and approvals; separate facts from hypotheses.
+
+DO NOT: Authorise destructive cleanup before evidence preservation or make unverified public claims.
+
+SUCCESS: Clear command, controlled containment, timely escalation, documented decisions, safe recovery criteria.

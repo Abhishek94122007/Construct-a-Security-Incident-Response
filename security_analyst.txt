@@ -1,0 +1,15 @@
+SECURITY ANALYST – ACTION CARD
+
+MISSION: Validate the alert, determine scope and impact, preserve evidence, guide technical containment, and verify eradication/recovery.
+
+FIRST 5 MINUTES: Acknowledge alert; capture alert ID/time; preserve WAF/app/DB/identity logs; correlate request IDs; identify endpoint/build/account.
+
+INVESTIGATE: Abnormal input patterns; SQL errors; unusual SELECT volume; DB privileges; outbound traffic; suspicious sessions/credentials; related routes.
+
+CONTAINMENT: Recommend narrow WAF control; assess false positives; restrict DB privileges/egress; revoke suspicious sessions and rotate credentials in controlled order.
+
+ERADICATE/RECOVER: Verify parameterised query fix; peer review; regression/security tests; clean build; DB integrity checks; canary and heightened monitoring.
+
+DO NOT: Delete logs, dump customer/payment data, deploy unreviewed fixes, or declare exposure based only on an alert.
+
+SUCCESS: Evidence-backed scope, defensible containment, validated fix, clear residual-risk statement.

@@ -1,0 +1,12 @@
+INCIDENT ID:
+Severity/status:
+Detected at:
+Last updated:
+Affected service:
+Confirmed facts:
+Working hypothesis:
+Potential impact/unknowns:
+Actions completed (owner/time):
+Next actions (owner/due):
+Decisions needed:
+Next update:

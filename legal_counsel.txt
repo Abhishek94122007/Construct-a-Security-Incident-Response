@@ -1,0 +1,15 @@
+LEGAL COUNSEL – ACTION CARD
+
+MISSION: Advise on legal privilege, evidence preservation, privacy/data breach assessment, contractual duties, and notification decisions.
+
+FIRST 5 MINUTES: Join bridge; identify jurisdictions, data types, affected entities, contracts, PSP and insurer obligations; advise on preservation.
+
+ASSESS: Whether personal data, payment account data, credentials, or regulated records may be involved; affected population; access vs acquisition.
+
+GUIDE: Notification thresholds/timelines; regulator/customer/payment-brand/contractual contacts; law-enforcement and insurer engagement; legal hold.
+
+DO: Request facts and uncertainty ranges; document advice and decision owners; coordinate Privacy/Compliance and Communications.
+
+DO NOT: Assume notification deadlines or breach thresholds without jurisdiction-specific facts; authorise evidence destruction.
+
+SUCCESS: Timely legal escalation, defensible notification decisions, preserved evidence, accurate approved communications.

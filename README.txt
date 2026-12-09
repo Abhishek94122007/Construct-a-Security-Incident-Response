@@ -1,0 +1,1 @@
+CSV files in this folder are blank templates. facilitator_decisions.csv is generated when src/facilitator.py is run.
